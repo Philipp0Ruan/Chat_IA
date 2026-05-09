@@ -1,0 +1,39 @@
+# Variáveis de ambiente / segredos
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+
+# Banco SQLite local
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / React
+node_modules/
+build/
+dist/
+.npm
+.eslintcache
+
+# Logs
+*.log
+logs/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
